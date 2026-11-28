@@ -1,0 +1,12 @@
+[package]
+name = "Notaker"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "notaker"
+path = "main.rs"
+
+[dependencies]
+EasyRust = { git = "https://github.com/KingNullboy/EasyRust" }
+serde_json = "1.0.154"
